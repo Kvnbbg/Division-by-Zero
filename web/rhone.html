@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparer deux prélèvements du Rhône à Lyon · TDAAH</title>
+<meta name="description" content="Comparer le pH et la conductivité à 25 °C de prélèvements historiques réels à Lyon, avec méthode et provenance.">
+<link rel="stylesheet" href="css/tdaah.css">
+<style>table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:.5rem;border-bottom:1px solid currentColor;vertical-align:top} .results{overflow:auto} .legend{font-size:.92em} select{min-width:9rem}</style>
+</head><body><main class="wrap">
+<nav class="links" aria-label="Retour"><a href="index.html">Appareil TDAAH</a></nav>
+<section class="hero"><h1>Comparer deux prélèvements du Rhône</h1>
+<p>Rhône à Lyon · station 06093050 · archive 2024. Le pH et la conductivité à 25 °C restent deux mesures distinctes. Ni diagnostic de pollution ni avis de baignade ou de potabilité.</p></section>
+<section class="card" aria-labelledby="compare">
+<h2 id="compare">Mesurer l’écart, pas seulement lire deux chiffres</h2>
+<div class="row"><div><label for="before">Prélèvement A</label><select id="before" disabled></select></div>
+<div><label for="after">Prélèvement B</label><select id="after" disabled></select></div></div>
+<p id="status" role="status">Chargement de l’archive Naïades…</p>
+<div id="result" class="results" hidden><table>
+<thead><tr><th scope="col">Paramètre</th><th scope="col">A</th><th scope="col">B</th><th scope="col">B moins A</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<p class="legend">L’écart n’est calculé que pour une même station, unité, fraction et méthode, avec deux résultats chiffrés, validés et quantifiés. Un écart affiché n’établit pas à lui seul une tendance ou une cause.</p>
+<p><a id="raw-source" hidden>Requête source Hub’Eau</a> · <a href="data/rhone-lyon-2024.json">Archive JSON filtrée</a> · <a href="https://www.data.gouv.fr/dataservices/hubeau-qualite-des-cours-deau">Documentation Hub’Eau</a></p>
+<noscript>Active JavaScript pour comparer les prélèvements. L’archive JSON reste accessible.</noscript>
+</section>
+</main><script src="js/river-measurements.js" defer></script><script src="js/river-view.js" defer></script></body></html>

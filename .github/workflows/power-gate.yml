@@ -39,7 +39,7 @@ jobs:
       - name: Verify repository contracts
         run: |
           test -f agent-spring-boot/pom.xml
-          test -f agent-spring-boot/src/main/java/fr/kvnbbg/tdaah/TdaahApplication.java
+          test -f agent-spring-boot/src/main/java/fr/kvnbbg/tdaah/TdaahAgentApplication.java
           test -f agent-spring-boot/src/test/resources/numeric-parity.json
           test -f web/index.html
           test -f web/js/convertisseur.js

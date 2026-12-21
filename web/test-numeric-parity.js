@@ -39,3 +39,4 @@ for (const c of corpus.cases) {
 }
 
 require("./js/river-measurements.test.js");
+require("./js/convertisseur.edge.test.js");

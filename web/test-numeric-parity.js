@@ -37,3 +37,5 @@ for (const c of corpus.cases) {
     assert.equal(result.value, c.value);
   });
 }
+
+require("./js/river-measurements.test.js");
